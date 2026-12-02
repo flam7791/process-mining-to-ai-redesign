@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or refer to this software, please cite it as below."
+type: software
+title: process-mining-to-ai-redesign
+abstract: "From an event log to an AI-first redesign proposal a process owner can decide on: process mining, AI-fit with hard autonomy caps, an explicit value case, and an agent that writes the memo without inventing a number."
+authors:
+  - given-names: Flavio
+    family-names: Mericio
+version: 0.1.0
+date-released: "2026-11-18"
+license: MIT
+repository-code: "https://github.com/flam7791/process-mining-to-ai-redesign"
+url: "https://github.com/flam7791/process-mining-to-ai-redesign"
+keywords:
+  - process-mining
+  - ai-redesign
+  - automation
+  - value-case
+  - ai-governance
