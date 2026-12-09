@@ -75,6 +75,10 @@ Designed for production; operated as a prototype. [OPERATIONS.md](OPERATIONS.md)
 
 More in [docs/design-decisions.md](docs/design-decisions.md).
 
+## Related repositories
+
+- [ai-value-realisation](https://github.com/flam7791/ai-value-realisation): once a redesign is approved, its value case becomes a benefit with a baseline, a control group where possible and Finance validation; that repository tracks whether the value arrives.
+
 ## Author
 
 Built by Flavio ([@flam7791](https://github.com/flam7791)), who designs AI adoption and governance approaches for large organisations, applies process mining and Six Sigma to operational redesign, and builds AI automation for SMEs.
