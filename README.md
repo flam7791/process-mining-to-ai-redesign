@@ -64,6 +64,8 @@ Check any memo before it goes out: `python evals/check_memo.py reports/latest/fa
 
 ## Running it in production
 
+Intended use, failure modes and human oversight are in the [system card](SYSTEM_CARD.md).
+
 Designed for production; operated as a prototype. [OPERATIONS.md](OPERATIONS.md) sets out the sample operating model: a release gate, a six-week pilot with one process owner and thresholds fixed in advance, monitoring of grounding failures, owner corrections and decisions per month, every confirmed failure becoming a regression case, and rollback to the previous tag.
 
 ## Design decisions

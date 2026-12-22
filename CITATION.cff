@@ -6,8 +6,8 @@ abstract: "From an event log to an AI-first redesign proposal a process owner ca
 authors:
   - given-names: Flavio
     family-names: Mericio
-version: 0.1.0
-date-released: "2026-11-18"
+version: 0.1.1
+date-released: "2026-12-22"
 license: MIT
 repository-code: "https://github.com/flam7791/process-mining-to-ai-redesign"
 url: "https://github.com/flam7791/process-mining-to-ai-redesign"

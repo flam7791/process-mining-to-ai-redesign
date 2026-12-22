@@ -8,3 +8,4 @@ Thumbs.db
 reports/latest/
 evals/cases/_log.csv
 PUSH.md
+*.egg-info/

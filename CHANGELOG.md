@@ -1,6 +1,11 @@
 # Changelog
 
-## Unreleased
+## v0.1.1 - 2026-12-22
+
+No behaviour change.
+
+- System card: intended use, what is out of scope, how it can fail, evaluation and human oversight.
+- `aief check --strict` in CI, so the repository is held to the portfolio's engineering standards.
 - Repository hygiene, no behaviour change: Dependabot for GitHub Actions; actions/checkout and actions/setup-python at v7, as in the platform repositories; SECURITY.md and CITATION.cff; AGENTS.md for coding agents.
 
 ## v0.1.0 - 2026-11-18
