@@ -1,10 +1,16 @@
 # process-mining-to-ai-redesign
 
-**From an event log to an AI-first redesign proposal a process owner can decide on: process mining, AI-fit with hard autonomy caps, an explicit value case, and an agent that writes the memo without inventing a number.**
+[![checks](https://github.com/flam7791/process-mining-to-ai-redesign/actions/workflows/checks.yml/badge.svg)](https://github.com/flam7791/process-mining-to-ai-redesign/actions/workflows/checks.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 
-## The problem
+**Redesign the process first, then decide where AI belongs in it.**
 
-Most "AI in operations" proposals start from the technology: a model is available, so a step gets automated. The result is often a faster version of a broken process. The bottleneck sits elsewhere, a rework loop absorbs a third of cases, and the value case rests on assumptions nobody wrote down. This repo starts from the evidence instead: mine where the time actually goes, judge where an agent can safely help, and put every estimate next to the assumption it depends on.
+**The problem.** Many AI projects make one step of a broken process faster. The delay sits somewhere else.
+
+![600 warranty claims: a third are sent back, and most waiting comes before one step](docs/img/result.png)
+
+**The result.** It reads the event log, finds where time is lost and proposes where AI may help and how far it may go alone. In the example, its proposals could take a claim from 141 to 84 hours, with every assumption listed.
+
+> Independent project. Every organisation in it is fictional and all data is synthetic.
 
 ## What it does
 
@@ -83,6 +89,4 @@ More in [docs/design-decisions.md](docs/design-decisions.md).
 
 ## Author
 
-Built by Flavio ([@flam7791](https://github.com/flam7791)), who designs AI adoption and governance approaches for large organisations, applies process mining and Six Sigma to operational redesign, and builds AI automation for SMEs.
-
-MIT licence.
+Built by Flavio ([@flam7791](https://github.com/flam7791)). MIT licence.
